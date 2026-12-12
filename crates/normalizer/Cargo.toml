@@ -1,0 +1,13 @@
+[package]
+name = "normalizer"
+version.workspace = true
+edition.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+ir = { path = "../ir" }
+docx_writer = { path = "../docx_writer" }
+serde.workspace = true
+unicode-normalization.workspace = true

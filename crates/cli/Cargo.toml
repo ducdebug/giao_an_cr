@@ -1,0 +1,14 @@
+[package]
+name = "cli"
+version.workspace = true
+edition.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+ir = { path = "../ir" }
+docx_reader = { path = "../docx_reader" }
+docx_writer = { path = "../docx_writer" }
+serde_json.workspace = true
+zip.workspace = true

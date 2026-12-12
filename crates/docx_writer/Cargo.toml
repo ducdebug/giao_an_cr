@@ -1,0 +1,21 @@
+[package]
+name = "docx_writer"
+version.workspace = true
+edition.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+ir = { path = "../ir" }
+docx_reader = { path = "../docx_reader" }
+zip.workspace = true
+quick-xml.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+chrono.workspace = true
+uuid.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

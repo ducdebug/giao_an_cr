@@ -1,0 +1,21 @@
+[package]
+name = "composer"
+version.workspace = true
+edition.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+ir = { path = "../ir" }
+docx_reader = { path = "../docx_reader" }
+normalizer = { path = "../normalizer" }
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+sha2.workspace = true
+hex.workspace = true
+
+[dev-dependencies]
+docx_writer = { path = "../docx_writer" }
+tempfile.workspace = true
